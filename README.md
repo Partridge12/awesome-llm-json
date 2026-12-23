@@ -169,3 +169,5 @@ Below is a list of hosted API models that support multiple parallel function cal
 ## Leaderboards
 
 [Berkeley Function-Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html) is an evaluation framework for LLMs' function-calling capabilities including over 2k question-function-answer pairs across languages like Python, Java, JavaScript, SQL, and REST API, focusing on simple, multiple, and parallel function calls, as well as function relevance detection.
+
+[AIModels.sh](https://aimodels.sh/) - Directory of AI models with token pricing, context windows, and side-by-side comparisons.
